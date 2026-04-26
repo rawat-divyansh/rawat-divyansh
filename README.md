@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Divyansh Rawat 👋
 
-<!--
-**rawat-divyansh/rawat-divyansh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BTech CSE @ Graphic Era Hill University (2026–2030)  
+🔐 Aspiring SOC Analyst | Cloud Security Enthusiast  
+📍 Haldwani, Uttarakhand, India  
 
-Here are some ideas to get you started:
+## 🛠️ What I'm working on
+- Learning cybersecurity fundamentals on TryHackMe
+- Practicing CTF challenges
+- Building toward ISC2 CC certification
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 Skills I'm developing
+`Network Security` `Log Analysis` `SIEM` `Linux` `Python` `Cloud Security`
+
+## 📫 Connect with me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Divyansh_Rawat-blue)](https://linkedin.com/in/rawatdivyansh)
+[![Email](https://img.shields.io/badge/Email-ProtonMail-blueviolet)](mailto:rawat.divyansh@protonmail.com)
